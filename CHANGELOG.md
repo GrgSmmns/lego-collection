@@ -1,15 +1,10 @@
 # Changelog
 
-## v2.5 - November 27, 2026
+## v2.5.1 - November 27, 2026
 
-- Combined Retired Wishlist and Looking For into Themes Wanted.
-- Updated NASA Apollo 11 Lunar Lander (10266) with Creator Expert / Space details and BrickReseller source.
-- Updated Carousel (10257) with BrickNav source.
-- Added Grand Carousel (10196), Ferris Wheel (10247), and Roller Coaster (10261) to Themes Wanted.
-- Preserved the original v2.4 layout and GREGO avatar rotation.
-
-## Totals
-- 43 owned physical sets
-- 34,792 owned pieces
-- 19 Themes Wanted records
-- 67 total records
+- Moved Yoda (75255) from Ordered / Coming Soon to owned Not Built.
+- Updated owned count from 43 to 44.
+- Updated Not Built count from 18 to 19.
+- Updated Ordered / Coming Soon count from 6 to 5.
+- Updated owned pieces from 34,792 to 36,563.
+- Preserved Themes Wanted, the original layout, and GREGO avatar rotation.
