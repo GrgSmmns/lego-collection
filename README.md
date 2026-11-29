@@ -1,5 +1,5 @@
-# My LEGO Collection Dashboard v2.1.1
+# My LEGO Collection Dashboard v2.5
 
-GitHub Pages dashboard with Owned, Built, Not Built, Retired Wishlist, Coming Soon, and Looking For views.
+The original dashboard layout and GREGO avatar rotation are preserved. Retired Wishlist and Looking For are now combined into Themes Wanted.
 
-Owned totals exclude Retired Wishlist, Coming Soon, and Looking For records.
+Collection baseline: 43 owned physical sets, 34,792 owned pieces, 19 Themes Wanted records, and 67 total records.

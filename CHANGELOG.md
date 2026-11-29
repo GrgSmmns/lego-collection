@@ -1,9 +1,15 @@
 # Changelog
 
-## v2.1.1 - November 27, 2026
+## v2.5 - November 27, 2026
 
-- Added images to all Coming Soon and Looking For records.
-- Removed duplicate Coming Soon and Looking For tabs.
-- Excluded Coming Soon and Looking For from All Owned and owned totals.
-- Kept 40 owned physical sets and 35,099 owned pieces.
-- Dashboard contains 58 unique records.
+- Combined Retired Wishlist and Looking For into Themes Wanted.
+- Updated NASA Apollo 11 Lunar Lander (10266) with Creator Expert / Space details and BrickReseller source.
+- Updated Carousel (10257) with BrickNav source.
+- Added Grand Carousel (10196), Ferris Wheel (10247), and Roller Coaster (10261) to Themes Wanted.
+- Preserved the original v2.4 layout and GREGO avatar rotation.
+
+## Totals
+- 43 owned physical sets
+- 34,792 owned pieces
+- 19 Themes Wanted records
+- 67 total records
